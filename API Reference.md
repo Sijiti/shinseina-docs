@@ -25,7 +25,6 @@ Every public function of the main modules: signature, what it does, return value
 | [InventoryModule](InventoryModule.html) | `ServerScriptService.Modules.InventoryModule` | Server |
 | [ReputationService](ReputationService.html) | `ServerScriptService.Modules.ReputationService` | Server |
 | [TemperatureService](TemperatureService.html) | `ServerScriptService.Modules.TemperatureService` | Server |
-
 | [PartCache](PartCache.html) | `Modules.Utilities.PartCache` | Both |
 | [SoundModule](SoundModule.html) | `Modules.Utilities.SoundModule` | Client |
 | [Color and particle helpers](Utilities.html) | `Modules.Utilities` | Both |
@@ -36,4 +35,5 @@ Every public function of the main modules: signature, what it does, return value
 | [ItemData and CurrencyFormat](Items-and-Currency-Data.html) | `Modules.Items` | Both |
 | [Character helpers](Character-Helpers.html) | `Modules.Character` | Both |
 | [HudSignals and DialogUtil](Gui-Helpers.html) | `Modules.Gui`, `Modules.Dialog` | Client |
+
 Descriptions were written from reading the code, which has no comments. If one is wrong, the code is the truth.
