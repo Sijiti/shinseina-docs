@@ -1,4 +1,7 @@
 ---
+title: Combat Framework
+parent: Systems
+nav_order: 3
 tags: [shinseina, system, combat]
 ---
 # Combat Framework

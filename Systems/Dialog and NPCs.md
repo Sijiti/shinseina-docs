@@ -1,4 +1,7 @@
 ---
+title: Dialog and NPCs
+parent: Systems
+nav_order: 8
 tags: [shinseina, system, world]
 ---
 # Dialog and NPCs

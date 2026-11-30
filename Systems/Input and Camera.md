@@ -1,4 +1,7 @@
 ---
+title: Input and Camera
+parent: Systems
+nav_order: 13
 tags: [shinseina, system, movement]
 ---
 # Input and Camera

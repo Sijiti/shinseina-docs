@@ -1,4 +1,7 @@
 ---
+title: Effects
+parent: Systems
+nav_order: 10
 tags: [shinseina, system, networking, visuals]
 ---
 # Effects

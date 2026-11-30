@@ -1,4 +1,7 @@
 ---
+title: Status Index
+parent: Indexes
+nav_order: 7
 tags: [shinseina, index]
 ---
 # Status Index

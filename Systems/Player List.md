@@ -1,4 +1,7 @@
 ---
+title: Player List
+parent: Systems
+nav_order: 17
 tags: [shinseina, system, ui]
 ---
 # Player List

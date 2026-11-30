@@ -1,4 +1,7 @@
 ---
+title: Skill Index
+parent: Indexes
+nav_order: 6
 tags: [shinseina, index]
 ---
 # Skill Index

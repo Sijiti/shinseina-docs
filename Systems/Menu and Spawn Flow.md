@@ -1,4 +1,7 @@
 ---
+title: Menu and Spawn Flow
+parent: Systems
+nav_order: 15
 tags: [shinseina, system, data, ui]
 ---
 # Menu and Spawn Flow

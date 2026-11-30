@@ -1,4 +1,7 @@
 ---
+title: Combat Tag
+parent: Systems
+nav_order: 4
 tags: [shinseina, system, combat]
 ---
 # Combat Tag

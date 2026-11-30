@@ -1,4 +1,7 @@
 ---
+title: ByteNet Networking
+parent: Systems
+nav_order: 1
 tags: [shinseina, system, networking]
 ---
 # ByteNet Networking

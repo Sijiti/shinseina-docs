@@ -1,3 +1,9 @@
-﻿title: Shinseina Docs
+title: Shinseina Docs
 description: Developer documentation for Shinseina, a Roblox combat/parkour RPG
-theme: jekyll-theme-cayman
+remote_theme: just-the-docs/just-the-docs
+plugins:
+  - jekyll-remote-theme
+search_enabled: true
+heading_anchors: true
+color_scheme: dark
+aux_links: {}

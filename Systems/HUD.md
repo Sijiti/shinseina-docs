@@ -1,4 +1,7 @@
 ---
+title: HUD
+parent: Systems
+nav_order: 12
 tags: [shinseina, system, ui]
 ---
 # HUD

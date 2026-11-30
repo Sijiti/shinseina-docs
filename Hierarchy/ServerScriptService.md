@@ -1,4 +1,7 @@
 ---
+title: ServerScriptService
+parent: Hierarchy
+nav_order: 2
 tags: [shinseina, hierarchy]
 ---
 # ServerScriptService

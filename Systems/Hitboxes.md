@@ -1,4 +1,7 @@
 ---
+title: Hitboxes
+parent: Systems
+nav_order: 11
 tags: [shinseina, system, combat]
 ---
 # Hitboxes

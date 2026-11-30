@@ -1,4 +1,7 @@
 ---
+title: Projectiles
+parent: Systems
+nav_order: 19
 tags: [shinseina, system, combat]
 ---
 # Projectiles

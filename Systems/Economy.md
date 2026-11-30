@@ -1,4 +1,7 @@
 ---
+title: Economy
+parent: Systems
+nav_order: 9
 tags: [shinseina, system, world]
 ---
 # Economy

@@ -1,4 +1,7 @@
 ---
+title: Weapons
+parent: Systems
+nav_order: 24
 tags: [shinseina, system, combat]
 ---
 # Weapons

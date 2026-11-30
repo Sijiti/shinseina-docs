@@ -1,4 +1,7 @@
 ---
+title: StarterGui
+parent: Hierarchy
+nav_order: 3
 tags: [shinseina, hierarchy]
 ---
 # StarterGui

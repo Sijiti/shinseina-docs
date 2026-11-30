@@ -1,4 +1,6 @@
 ---
+title: Design Doc
+nav_order: 7
 tags: [shinseina, reference]
 ---
 # Design Doc

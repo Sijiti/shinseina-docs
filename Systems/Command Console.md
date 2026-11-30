@@ -1,4 +1,7 @@
 ---
+title: Command Console
+parent: Systems
+nav_order: 5
 tags: [shinseina, system, tools]
 ---
 # Command Console

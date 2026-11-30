@@ -1,4 +1,7 @@
 ---
+title: Debug Tools
+parent: Systems
+nav_order: 7
 tags: [shinseina, system, tools]
 ---
 # Debug Tools

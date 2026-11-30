@@ -1,4 +1,7 @@
 ---
+title: Effect Index
+parent: Indexes
+nav_order: 2
 tags: [shinseina, index]
 ---
 # Effect Index

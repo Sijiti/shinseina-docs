@@ -1,4 +1,7 @@
 ---
+title: Server Utilities
+parent: Systems
+nav_order: 22
 tags: [shinseina, system, tools]
 ---
 # Server Utilities

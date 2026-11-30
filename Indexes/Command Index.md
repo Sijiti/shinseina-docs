@@ -1,4 +1,7 @@
 ---
+title: Command Index
+parent: Indexes
+nav_order: 1
 tags: [shinseina, index]
 ---
 # Command Index

@@ -1,4 +1,7 @@
 ---
+title: Your First Spell
+parent: Guides
+nav_order: 2
 tags: [shinseina, guide, beginner]
 ---
 # Your First Spell

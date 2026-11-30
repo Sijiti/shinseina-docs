@@ -1,4 +1,7 @@
 ---
+title: Damage and Healing
+parent: Systems
+nav_order: 6
 tags: [shinseina, system, combat]
 ---
 # Damage and Healing

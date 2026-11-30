@@ -1,4 +1,7 @@
 ---
+title: Content Creation Guide
+parent: Guides
+nav_order: 1
 tags: [shinseina, guide]
 ---
 # Content Creation Guide

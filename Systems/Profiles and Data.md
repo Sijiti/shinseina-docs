@@ -1,4 +1,7 @@
 ---
+title: Profiles and Data
+parent: Systems
+nav_order: 18
 tags: [shinseina, system, data]
 ---
 # Profiles and Data

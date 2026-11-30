@@ -1,4 +1,7 @@
 ---
+title: StarterPlayer
+parent: Hierarchy
+nav_order: 4
 tags: [shinseina, hierarchy]
 ---
 # StarterPlayer

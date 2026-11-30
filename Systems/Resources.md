@@ -1,4 +1,7 @@
 ---
+title: Resources
+parent: Systems
+nav_order: 21
 tags: [shinseina, system, combat]
 ---
 # Resources

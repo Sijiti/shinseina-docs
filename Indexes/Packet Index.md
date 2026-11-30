@@ -1,4 +1,7 @@
 ---
+title: Packet Index
+parent: Indexes
+nav_order: 5
 tags: [shinseina, index]
 ---
 # Packet Index

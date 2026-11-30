@@ -1,4 +1,6 @@
 ---
+title: Conventions
+nav_order: 6
 tags: [shinseina, reference]
 ---
 # Conventions

@@ -1,4 +1,6 @@
 ---
+title: Home
+nav_order: 1
 tags: [shinseina, moc]
 ---
 # Shinseina
@@ -7,6 +9,8 @@ Roblox combat / parkour RPG, PC only. placeId `91016129518167`, universe `997803
 Snapshot from Studio on 2026-11-29: **414 scripts, ~58,700 lines**.
 
 Open the canvas for the visual map.
+
+Looking for functions? See the [API Reference](api/).
 
 ## Core combat
 - [Combat Framework](Systems/Combat%20Framework.html) - CombatModule: characters, skills, statuses, client prediction

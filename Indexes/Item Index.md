@@ -1,4 +1,7 @@
 ---
+title: Item Index
+parent: Indexes
+nav_order: 3
 tags: [shinseina, index]
 ---
 # Item Index

@@ -1,4 +1,7 @@
 ---
+title: Parkour
+parent: Systems
+nav_order: 16
 tags: [shinseina, system, movement]
 ---
 # Parkour

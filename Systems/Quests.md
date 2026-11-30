@@ -1,4 +1,7 @@
 ---
+title: Quests
+parent: Systems
+nav_order: 20
 tags: [shinseina, system, world]
 ---
 # Quests

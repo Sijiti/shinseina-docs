@@ -1,4 +1,7 @@
 ---
+title: Character and Appearance
+parent: Systems
+nav_order: 2
 tags: [shinseina, system, character]
 ---
 # Character and Appearance

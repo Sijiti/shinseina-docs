@@ -1,4 +1,7 @@
 ---
+title: ReplicatedStorage
+parent: Hierarchy
+nav_order: 1
 tags: [shinseina, hierarchy]
 ---
 # ReplicatedStorage

@@ -1,4 +1,7 @@
 ---
+title: Inventory
+parent: Systems
+nav_order: 14
 tags: [shinseina, system, data]
 ---
 # Inventory

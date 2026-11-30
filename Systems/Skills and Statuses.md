@@ -1,4 +1,7 @@
 ---
+title: Skills and Statuses
+parent: Systems
+nav_order: 23
 tags: [shinseina, system, combat]
 ---
 # Skills and Statuses

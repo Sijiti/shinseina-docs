@@ -1,4 +1,7 @@
 ---
+title: NPC Index
+parent: Indexes
+nav_order: 4
 tags: [shinseina, index]
 ---
 # NPC Index

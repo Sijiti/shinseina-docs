@@ -1,4 +1,7 @@
 ---
+title: Workspace
+parent: Hierarchy
+nav_order: 5
 tags: [shinseina, hierarchy]
 ---
 # Workspace
