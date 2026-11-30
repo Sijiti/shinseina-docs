@@ -7,7 +7,9 @@ nav_order: 12
 
 `ServerScriptService.Modules.QuestService`. Quests are modules in `QuestService.Quests.<Id>`; progress is in `profile.Data.Quests`.
 
+{% raw %}
 A quest module: `Objectives = {{Type = "Talk", Npc = "..."}, {Type = "Bring", Item = "Herb", Amount = 3}}`, `Rewards = {Currency = ..., Items = {...}}`.
+{% endraw %}
 
 | Function | Returns | What it does |
 |---|---|---|
