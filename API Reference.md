@@ -13,6 +13,7 @@ Every public function of the main modules: signature, what it does, return value
 | [CombatModule](CombatModule.html) | `ReplicatedStorage.Modules.Combat.CombatModule` | Both |
 | [Character](Character.html) | `CombatModule.character` | Both |
 | [Skill](Skill.html) | `CombatModule.skill` | Both |
+| [SkillKit](SkillKit.html) | `Modules.Combat.SkillKit` | Both |
 | [StatusEffect](StatusEffect.html) | `CombatModule.statusEffect` | Both |
 | [DamageModule and HealModule](Damage-and-Heal.html) | `Modules.Combat` | Server |
 | [ProjectileModule](ProjectileModule.html) | `Modules.Combat.ProjectileModule` | Both |
