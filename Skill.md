@@ -5,7 +5,7 @@ nav_order: 3
 ---
 # Skill
 
-`CombatModule.skill`. What you get from `combat.CreateSkill`. A skill has a server part and a client part. You override the `On...` hooks and leave the rest alone.
+`CombatModule.skill`. What you get from `combat.CreateSkill`. A skill has a server part and a client part. You override the `On...` hooks and leave the rest alone. Inside the hooks, write the skill with [SkillKit](SkillKit.html).
 
 ## Hooks you override
 
