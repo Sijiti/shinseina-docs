@@ -28,7 +28,7 @@ nav_order: 4
 | `:GetStartTimestamp()` / `:GetEndTimestamp()` | When it began and when it will end. |
 | `:GetTags()` / `:HasTag(tag)` | Tags it carries. |
 | `:SetMetadata(table)` / `:GetMetadata()` / `:ClearMetadata()` | Free data on the status. |
-| `:SetHumanoidData(props, priority)` | Overrides Humanoid values (walk speed, jump) while active. |
+| `:SetHumanoidData(props, priority)` | Overrides Humanoid values (walk speed) while active. |
 | `:ClearHumanoidData()` / `:GetHumanoidData()` | Remove or read them. |
 | `:GetModificationPriority()` | The `DamageModificationPriority` field, sets the order of `HandleDamage`. |
 | `:CreateDamageContainer(damage)` | Builds a damage table. |
