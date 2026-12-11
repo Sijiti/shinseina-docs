@@ -84,7 +84,7 @@ Slow statuses in the default Increment mode add up. To re-apply a slow, destroy 
 | `Damage` | Damage table for `DamageModule.Apply`, or a function returning one. Copied per hit. |
 | `Push` | Knockback direction: a Vector3, a `function(targetRoot, source)`, `"Toward"` (pull to the caster), or by default away from `Center` or the caster. |
 | `Launch`, `LaunchDivisor` | Tilts the knockback upward by `Launch` degrees. |
-| `Status` | Statuses for the target: `{"Fear", 1.5}` or a list like `{{"Fear", 1.5}, {"Slow", 2, 8, When = "Blocked"}}`. Entry: name, duration, then extra arguments. `When`: `"Hit"` (default), `"Blocked"` or `"Always"`. |
+| `Status` | Statuses for the target: `{"Fear", 1.5}` or a list like {% raw %}`{{"Fear", 1.5}, {"Slow", 2, 8, When = "Blocked"}}`{% endraw %}. Entry: name, duration, then extra arguments. `When`: `"Hit"` (default), `"Blocked"` or `"Always"`. |
 | `OnHit(target, targetRoot, result, source)` | Runs after a clean hit. |
 | `OnBlocked(target, targetRoot, result, source)` | Runs when the target blocked. |
 | `Effect`, `Sound`, `Extra` | Hit effects (`Effect = false` skips the punch effect; `Extra` adds effects by name, or a function returning them). `Effects` replaces them all. |
