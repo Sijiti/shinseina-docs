@@ -15,7 +15,8 @@ Every public function of the main modules: signature, what it does, return value
 | [Skill](Skill.html) | `CombatModule.skill` | Both |
 | [SkillKit](SkillKit.html) | `Modules.Combat.SkillKit` | Both |
 | [StatusEffect](StatusEffect.html) | `CombatModule.statusEffect` | Both |
-| [DamageModule and HealModule](Damage-and-Heal.html) | `Modules.Combat` | Server |
+| [DamageModule](DamageModule.html) | `Modules.Combat.DamageModule` | Server |
+| [HealModule](HealModule.html) | `Modules.Combat.HealModule` | Server |
 | [ProjectileModule](ProjectileModule.html) | `Modules.Combat.ProjectileModule` | Both |
 | [HitboxModule](HitboxModule.html) | `Modules.Combat.HitboxModule` | Server |
 | [EffectModule](EffectModule.html) | `Modules.Replication.EffectModule` | Both |
@@ -28,13 +29,22 @@ Every public function of the main modules: signature, what it does, return value
 | [TemperatureService](TemperatureService.html) | `ServerScriptService.Modules.TemperatureService` | Server |
 | [PartCache](PartCache.html) | `Modules.Utilities.PartCache` | Both |
 | [SoundModule](SoundModule.html) | `Modules.Utilities.SoundModule` | Client |
-| [Color and particle helpers](Utilities.html) | `Modules.Utilities` | Both |
+| [ColorUtilities](ColorUtilities.html) | `Modules.Utilities.ColorUtilities` | Both |
+| [ParticleUtilities](ParticleUtilities.html) | `Modules.Utilities.ParticleUtilities` | Both |
 | [CameraShakeModule](CameraShakeModule.html) | `Modules.Utilities.CameraShakeModule` | Client |
 | [RagdollModule](RagdollModule.html) | `Modules.Combat.RagdollModule` | Both |
 | [CombatTag](CombatTag.html) | `Modules.Combat.CombatTag` | Server |
-| [Targeting and weapons](Targeting-and-Weapons.html) | `Modules.Combat` | Both |
-| [ItemData and CurrencyFormat](Items-and-Currency-Data.html) | `Modules.Items` | Both |
-| [Character helpers](Character-Helpers.html) | `Modules.Character` | Both |
-| [HudSignals and DialogUtil](Gui-Helpers.html) | `Modules.Gui`, `Modules.Dialog` | Client |
+| [TargetModule](TargetModule.html) | `Modules.Combat.TargetModule` | Both |
+| [WeaponData](WeaponData.html) | `Modules.Combat.WeaponData` | Both |
+| [WeaponTrail](WeaponTrail.html) | `Modules.Combat.WeaponTrail` | Both |
+| [ItemData](ItemData.html) | `Modules.Items.ItemData` | Both |
+| [CurrencyFormat](CurrencyFormat.html) | `Modules.Items.CurrencyFormat` | Both |
+| [CharacterName](CharacterName.html) | `Modules.Character.CharacterName` | Both |
+| [PositionModule](PositionModule.html) | `Modules.Character.PositionModule` | Both |
+| [AnimationModule](AnimationModule.html) | `Modules.Character.AnimationModule` | Both |
+| [EmoteModule](EmoteModule.html) | `Modules.Character.EmoteModule` | Client |
+| [NameData](NameData.html) | `Modules.Character.NameData` | Both |
+| [HudSignals](HudSignals.html) | `Modules.Gui.HudSignals` | Client |
+| [DialogUtil](DialogUtil.html) | `Modules.Dialog.DialogUtil` | Client |
 
 Descriptions were written from reading the code, which has no comments. If one is wrong, the code is the truth.
